@@ -1,7 +1,5 @@
 import "./style.css";
 import { Link } from "react-router-dom";
-import "swiper/css";
-import "swiper/css/pagination";
 import Slider from "../Slider";
 
 

@@ -5,31 +5,47 @@
     z-index: 2;
     @media (min-width:1024px) {
         width: 100%;
-        max-width: 25rem;
+        max-width: 30rem;
     }
     
   }
   
-  .slider-wrapper{
+  .slider-viewport {
+    overflow: hidden;
+    touch-action: pan-y;         /* browser keeps vertical scroll */
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    cursor: grab;
+  }
+  .slider-viewport:active {
+    cursor: grabbing;
+  }
+  
+  .slider-wrapper {
     display: flex;
-    position: relative;
+    will-change: transform;
   }
   
   .slide{
+    width: 100%;
+    pointer-events: none;
     transition: all .5s ease;
      @media (min-width:1024px) {
         width: 100%;
-        max-width: 25rem;
+        max-width: 30rem;
      }
   }
 
   .slide img{
-
+    user-select: none; 
+    -webkit-user-select: none;
+    display: block;
     max-height: 25rem;
     object-fit: cover;
     pointer-events: none;
     @media (min-width:1024px) {
-        width: 25rem;
+        width: 30rem;
         
     }
   }
